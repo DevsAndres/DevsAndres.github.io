@@ -1,1 +1,1 @@
-Nuevo proyecto en prograso
+Nuevo proyecto en progreso
